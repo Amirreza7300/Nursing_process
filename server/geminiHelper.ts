@@ -29,9 +29,9 @@ export function getAllApiKeys(): string[] {
     }
   }
   if (process.env.GEMINI_API_KEY) {
-    const single = process.env.GEMINI_API_KEY.trim();
-    if (single && !keys.includes(single)) {
-      keys.push(single);
+    const list = process.env.GEMINI_API_KEY.split(',').map(k => k.trim()).filter(Boolean);
+    for (const k of list) {
+      if (!keys.includes(k)) keys.push(k);
     }
   }
   return keys;
