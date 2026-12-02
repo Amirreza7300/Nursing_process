@@ -1,0 +1,160 @@
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.0.0/Vazirmatn-font-face.css');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: "Vazirmatn", sans-serif;
+  background-color: #f8fafc;
+  background-image: radial-gradient(circle at top right, #e0f2fe 0%, #f8fafc 40%, #f1f5f9 100%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background-color: #0d9488;
+  color: white;
+}
+
+/* Markdown Styles */
+.markdown-body {
+  color: #334155;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.markdown-body h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  color: #0f172a;
+}
+
+.markdown-body h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #0f766e; /* teal-700 */
+  background-color: #f0fdfa; /* teal-50 */
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border-right: 4px solid #0d9488; /* teal-600 */
+  display: inline-block;
+  width: 100%;
+}
+
+.markdown-body h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}
+
+.markdown-body p {
+  margin-bottom: 1rem;
+}
+
+.markdown-body ul {
+  list-style-type: none;
+  padding-right: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.markdown-body ul li {
+  position: relative;
+  padding-right: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body ul li::before {
+  content: "•";
+  color: #0d9488;
+  font-weight: bold;
+  font-size: 1.5rem;
+  position: absolute;
+  right: 0;
+  top: -0.4rem;
+}
+
+.markdown-body ol {
+  list-style-type: decimal;
+  padding-right: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.markdown-body ol li {
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body ol li > * {
+  font-weight: 400;
+}
+
+.markdown-body strong {
+  font-weight: 700;
+  color: #0f172a;
+  background-color: #f1f5f9;
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 20px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+
+/* Print Styles for PDF Export */
+@media print {
+  @page {
+    margin: 1.5cm;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-content {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: white !important;
+    padding: 0 !important;
+  }
+  .markdown-body {
+    font-size: 12pt;
+    color: black !important;
+  }
+  .markdown-body h1, .markdown-body h2, .markdown-body h3 {
+    color: black !important;
+    page-break-after: avoid;
+  }
+  .markdown-body h2 {
+    border-right-color: #000 !important;
+    background-color: #f3f4f6 !important;
+  }
+  .markdown-body p, .markdown-body li {
+    page-break-inside: avoid;
+  }
+  .markdown-body strong {
+    background-color: transparent;
+  }
+}

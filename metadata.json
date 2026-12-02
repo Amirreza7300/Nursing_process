@@ -1,0 +1,8 @@
+{
+  "name": "Remix دستیار فرآیند پرستاری ناندا",
+  "description": "سامانه هوشمند تدوین فرآیند پرستاری ناندا (NANDA) و نگارش گزارش‌های رسمی پرستاری شیفت بخش‌های بیمارستانی مجهز به ربات تلگرام و مینی اپ (TWA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
